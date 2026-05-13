@@ -1,0 +1,21 @@
+{
+  "full_name": "Miguel Ángel Garrido Castañeda",
+  "name": "Miguel",
+  "current_role": "Data Scientist",
+  "location": "Texcoco, Mexico",
+  "email": "miguelgarrido160158@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/miguel-garrido-885628199/",
+  "specialties": [
+    "Data Science",
+    "Artificial Intelligence",
+    "Gen AI"
+  ],
+  "years_experience": 4,
+  "education": [
+    {
+      "degree": "Master deegree in Computer Science",
+      "institution": "CIC-IPN",
+      "year": "2022"
+    }
+  ]
+}
